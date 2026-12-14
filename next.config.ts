@@ -12,6 +12,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Hostinger build sandbox blocks loopback sockets; run PostCSS in worker threads instead
+  experimental: { turbopackPluginRuntimeStrategy: "workerThreads" },
   images: { formats: ["image/avif", "image/webp"] },
   async headers() {
     return [
