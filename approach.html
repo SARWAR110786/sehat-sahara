@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision and impact · Sehat Sahara AI</title>
+<meta name="claude:search" content="Website for Sehat Sahara AI, a community health access initiative with an AI companion called Saathi. Visitors read about the mission, try a sample chat, preview a local care finder, watch field footage and get in touch about partnerships. Styled as a health nonprofit site in green and white with Urdu and Sindhi lettering.">
+<meta name="description" content="Sehat Sahara AI: multilingual health information, local care navigation and human support for underserved communities in Sindh, Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Hanken+Grotesk:wght@600;700;800&family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1510);--alt:light-dark(#eef6f1,#11211a);--ink:light-dark(#10201a,#e9f3ee);--mute:light-dark(#4a5d54,#a5bbb0);
+--line:light-dark(#d9e7df,#22382d);--card:light-dark(#ffffff,#13261d);--g:#0b6b43;--gd:#064a2e;--gh:#095a38;--soft:#c9f0d8;--lime:#8cc63f;--onl:#0b3d22;--tint:light-dark(#0b6b43,#7fd8a6);
+--h:"Hanken Grotesk",system-ui,sans-serif;--b:"Atkinson Hyperlegible",system-ui,sans-serif;--r:16px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--h);line-height:1.08;margin:0 0 .5em;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,48px);font-weight:800}h3{font-size:20px;font-weight:700;line-height:1.25}
+p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img,video{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.sec{padding:clamp(60px,8vw,110px) 0}.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:58ch}
+.kick{font:700 15px var(--h);color:var(--tint);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:999px;font:700 16px/1.2 var(--h);text-decoration:none;border:2px solid transparent;cursor:pointer;text-align:center;transition:background .2s,color .2s}
+.btn.p{background:var(--g);color:#fff}.btn.p:hover{background:var(--gh)}
+.btn.wt{background:#fff;color:var(--gd)}.btn.wt:hover{background:var(--soft)}
+.btn.o{border-color:currentColor;background:transparent}.btn.o:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:560px){.btns{flex-direction:column;align-items:stretch}.btns .btn{width:100%}}
+.chip{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--alt);border:1px solid var(--line);font-size:15px;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+:focus-visible{outline:3px solid #f2b84b;outline-offset:3px;border-radius:6px}
+.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}.sd{font-family:"Noto Naskh Arabic",serif}
+.ajrak{height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16'%3E%3Crect width='32' height='16' fill='%23064a2e'/%3E%3Cpath d='M8 1.5l6.5 6.5L8 14.5 1.5 8z' fill='%23ffffff'/%3E%3Ccircle cx='8' cy='8' r='2' fill='%230b6b43'/%3E%3Cpath d='M24 4l4 4-4 4-4-4z' fill='none' stroke='%23c9f0d8' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x center/32px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="ldr" aria-hidden="true"><div class="in"><div class="lg">Sehat Sahara <span>AI</span></div><div class="tg">Initializing Saathi...</div><div class="pb"><i></i></div><div class="pc"><span>Loading</span><b>0%</b></div></div></div>
+
+<!-- NAV -->
+<style>
+header.nav2{position:sticky;top:0;z-index:60}
+.navbar{height:78px;background:light-dark(rgba(255,255,255,.88),rgba(12,26,19,.88));backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid light-dark(rgba(11,107,67,.1),#22382d);transition:background .25s,box-shadow .25s}
+.nav2.sc .navbar{background:light-dark(rgba(255,255,255,.97),rgba(12,26,19,.97));box-shadow:0 10px 30px light-dark(rgba(16,80,45,.1),rgba(0,0,0,.35))}
+.nwrap{max-width:1320px;height:100%;margin:0 auto;padding:0 clamp(16px,3vw,32px);display:flex;align-items:center;gap:10px}
+.nav2 .brand{font:800 21px/1 var(--h);letter-spacing:-.02em;color:var(--tint);text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav2 .brand span{color:var(--ink)}
+.mnu{display:flex;gap:2px;list-style:none;margin:0;padding:0;height:100%;align-items:center}
+.mnu>li{position:relative;height:100%;display:flex;align-items:center}
+.mnu>li>a,.mnu>li>button{display:flex;align-items:center;gap:7px;padding:10px 14px;border-radius:10px;font:600 15px var(--h);color:var(--mute);text-decoration:none;background:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.mnu>li>button::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.mnu>li:hover>button,.mnu>li>a:hover,.mnu>li.open>button{color:var(--ink);background:light-dark(#f0f7f2,#173a28)}
+.mnu>li.open>button::after,.mnu>li:hover>button::after{transform:translateY(1px) rotate(-135deg)}
+.mnu>li.cur>a,.mnu>li.cur>button{color:var(--tint)}
+.mnu>li.cur>a::before,.mnu>li.cur>button::before{content:"";position:absolute;left:14px;right:14px;bottom:14px;height:2px;border-radius:2px;background:var(--tint)}
+.ddp{position:absolute;top:calc(100% - 10px);left:50%;min-width:290px;padding:8px;border-radius:18px;background:light-dark(#fff,#13261d);border:1px solid light-dark(#e3efe7,#22382d);box-shadow:0 24px 50px light-dark(rgba(16,80,45,.16),rgba(0,0,0,.5));opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity .2s,transform .2s,visibility .2s}
+.mnu>li:hover .ddp,.mnu>li:focus-within .ddp,.mnu>li.open .ddp{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddp a{display:block;padding:11px 14px;border-radius:12px;text-decoration:none;color:var(--ink)}
+.ddp a b{display:block;font:700 15px var(--h)}.ddp a small{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.ddp a:hover{background:light-dark(#f0f7f2,#173a28)}.ddp a:hover b{color:var(--tint)}
+.nav2 .cta{min-height:46px;border-radius:12px;padding:10px 20px;margin-left:10px;font-size:15px;white-space:nowrap}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid light-dark(#dcebe1,#22382d);background:light-dark(#fff,#13261d);cursor:pointer;position:relative;flex:none}
+.burger i{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s,top .25s}
+.burger i:nth-child(1){top:15px}.burger i:nth-child(2){top:22px}.burger i:nth-child(3){top:29px}
+.nav2.open .burger i:nth-child(1){top:22px;transform:rotate(45deg)}.nav2.open .burger i:nth-child(2){opacity:0}.nav2.open .burger i:nth-child(3){top:22px;transform:rotate(-45deg)}
+.drawer{display:none}
+@media(max-width:1100px){
+.nav2 .mnu,.nav2 .cta{display:none}.burger{display:block}
+.drawer{display:block;position:absolute;left:0;right:0;top:78px;max-height:calc(100dvh - 78px);overflow-y:auto;background:light-dark(#fff,#13261d);border-bottom:1px solid light-dark(#e3efe7,#22382d);box-shadow:0 24px 50px light-dark(rgba(16,80,45,.16),rgba(0,0,0,.5));padding:10px clamp(16px,3vw,32px) 18px;opacity:0;transform:translateY(-8px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility .2s}
+.nav2.open .drawer{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+.drawer>a.lk,.drawer summary{display:flex;justify-content:space-between;align-items:center;padding:15px 6px;font:700 17px var(--h);color:var(--ink);text-decoration:none;border-bottom:1px solid light-dark(#edf3ef,#22382d);cursor:pointer;list-style:none}
+.drawer details{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;margin:0}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .2s}
+.drawer details[open] summary::after{transform:rotate(-135deg)}
+.drawer details a{display:block;padding:11px 14px;margin:4px 0;border-radius:12px;text-decoration:none;color:var(--ink);font:600 15.5px var(--h);background:light-dark(#f4f9f6,#173a28)}
+.drawer details a small{display:block;font:400 13px var(--b);color:var(--mute)}
+.drawer .cur{color:var(--tint)!important}
+.drawer .btn{width:100%;margin-top:14px;border-radius:14px;min-height:52px}
+}
+@media(max-width:400px){.nav2 .brand{font-size:18px}}
+</style>
+<header class="nav2" id="nav"><div class="navbar"><div class="nwrap">
+  <a class="brand" href="index.html">Sehat Sahara <span>AI</span></a>
+  <nav aria-label="Main"><ul class="mnu" id="links"><li><a href="index.html">Home</a></li><li><button type="button" aria-expanded="false">About</button><div class="ddp"><a href="index.html#about"><b>Who we are</b><small>Our mission and belief</small></a><a href="work.html"><b>Our work</b><small>Four interconnected areas</small></a><a href="work.html#approach"><b>Our unique approach</b><small>Speak without fear of judgement</small></a></div></li><li><button type="button" aria-expanded="false">Saathi</button><div class="ddp"><a href="index.html#meet"><b>Meet Saathi</b><small>Your trusted health companion</small></a><a href="index.html#how"><b>How it works</b><small>From a question to real care</small></a><a href="approach.html#app"><b>Future health app</b><small>Where Saathi is heading</small></a></div></li><li><button type="button" aria-expanded="false">Community</button><div class="ddp"><a href="community.html#camps"><b>Community health camps</b><small>Care closer to villages</small></a><a href="community.html#men"><b>Why include men</b><small>Partners in healthier homes</small></a><a href="community.html#stories"><b>Community stories</b><small>Dignity in every story</small></a></div></li><li class="cur"><button type="button" aria-expanded="false">Impact</button><div class="ddp"><a href="approach.html#impact"><b>Our impact and reach</b><small>What we will measure</small></a><a href="approach.html#trust"><b>Privacy and safety</b><small>Trust is the foundation</small></a><a href="approach.html#roadmap"><b>Roadmap</b><small>Where we are going</small></a></div></li><li><button type="button" aria-expanded="false">Partner</button><div class="ddp"><a href="partner.html#why"><b>Why partner with us</b><small>Our approach for funders</small></a><a href="partner.html#invest"><b>Investment areas</b><small>Where support helps most</small></a><a href="partner.html#contact"><b>Contact us</b><small>Start a conversation</small></a><a href="partner.html#faq"><b>FAQ</b><small>Questions people ask</small></a></div></li></ul></nav>
+  <a class="btn p cta" href="#saathi">Talk to Saathi</a>
+  <button class="burger" id="menu" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><i></i><i></i><i></i></button>
+</div></div>
+<div class="drawer" id="drawer"><a class="lk" href="index.html">Home</a><details><summary class="">About</summary><a href="index.html#about">Who we are<small>Our mission and belief</small></a><a href="work.html">Our work<small>Four interconnected areas</small></a><a href="work.html#approach">Our unique approach<small>Speak without fear of judgement</small></a></details><details><summary class="">Saathi</summary><a href="index.html#meet">Meet Saathi<small>Your trusted health companion</small></a><a href="index.html#how">How it works<small>From a question to real care</small></a><a href="approach.html#app">Future health app<small>Where Saathi is heading</small></a></details><details><summary class="">Community</summary><a href="community.html#camps">Community health camps<small>Care closer to villages</small></a><a href="community.html#men">Why include men<small>Partners in healthier homes</small></a><a href="community.html#stories">Community stories<small>Dignity in every story</small></a></details><details open><summary class="cur">Impact</summary><a href="approach.html#impact">Our impact and reach<small>What we will measure</small></a><a href="approach.html#trust">Privacy and safety<small>Trust is the foundation</small></a><a href="approach.html#roadmap">Roadmap<small>Where we are going</small></a></details><details><summary class="">Partner</summary><a href="partner.html#why">Why partner with us<small>Our approach for funders</small></a><a href="partner.html#invest">Investment areas<small>Where support helps most</small></a><a href="partner.html#contact">Contact us<small>Start a conversation</small></a><a href="partner.html#faq">FAQ<small>Questions people ask</small></a></details><a class="btn p" href="#saathi">Talk to Saathi</a></div>
+</header>
+<script>
+{
+const dds = [...document.querySelectorAll(".mnu>li>button")];
+dds.forEach(b => b.addEventListener("click", e => { e.stopPropagation(); const li = b.parentElement, o = !li.classList.contains("open"); dds.forEach(x => { x.parentElement.classList.remove("open"); x.setAttribute("aria-expanded", "false"); }); li.classList.toggle("open", o); b.setAttribute("aria-expanded", o); }));
+document.addEventListener("click", () => dds.forEach(x => { x.parentElement.classList.remove("open"); x.setAttribute("aria-expanded", "false"); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") dds.forEach(x => { x.parentElement.classList.remove("open"); x.setAttribute("aria-expanded", "false"); }); });
+}
+</script>
+<style>
+.phd{background:radial-gradient(50% 70% at 80% 30%,#1a9a5e 0,transparent 70%),linear-gradient(120deg,#0a5f3b,#0b6b43 45%,#0d7a4c);color:#fff;margin-top:-78px;padding:clamp(130px,14vw,170px) 0 clamp(56px,7vw,84px);position:relative;overflow:hidden}
+.phd::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px);background-size:24px 24px;mask-image:linear-gradient(90deg,#000,transparent 75%)}
+.phd .w{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:center}
+.phd .crumb{font:700 14px var(--h);color:#cdeedb;margin-bottom:14px}.phd .crumb a{color:#fff;text-decoration:none}
+.phd h1{font-size:clamp(36px,4.8vw,62px);font-weight:800;letter-spacing:-.03em;line-height:1.04;color:#fff;margin:0 0 14px}
+.phd p{font-size:clamp(17px,1.5vw,20px);color:#d6f1e1;max-width:50ch;margin:0}
+.phd figure{margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3;border:5px solid rgba(255,255,255,.9);box-shadow:0 30px 60px rgba(0,0,0,.25);transform:rotate(2deg)}
+.phd img{width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.phd .w{grid-template-columns:1fr}.phd figure{max-width:440px;transform:none}}
+.cgrid{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:1000px){.cgrid{grid-template-columns:repeat(min(var(--c,3),2),minmax(0,1fr))}}
+@media(max-width:600px){.cgrid{grid-template-columns:1fr}}
+.cd{background:light-dark(#fff,#13261d);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:22px;padding:24px;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s}
+.cd:hover{transform:translateY(-5px)}
+.cd h3{margin:0 0 8px;font-size:19px}.cd p{margin:0;color:var(--mute);font-size:15.5px}
+.cd .tg2{display:inline-block;font:800 12.5px var(--h);color:var(--tint);background:light-dark(#e6f5ec,#173a28);padding:5px 11px;border-radius:999px;margin-bottom:14px}
+.cd.g{background:linear-gradient(140deg,#0b6b43,#159457);color:#fff;border:0}.cd.g p{color:#d6f1e1}.cd.g .tg2{background:rgba(255,255,255,.16);color:#fff}
+.cd.img{padding:0;overflow:hidden}.cd.img img{width:100%;aspect-ratio:4/3;object-fit:cover}.cd.img div{padding:20px 22px 24px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:40px}
+.two.rev>:first-child{order:2}
+.two figure{margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3;border:5px solid light-dark(#fff,#13261d);box-shadow:var(--sh)}
+.two figure img,.two figure video{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.two{grid-template-columns:1fr}.two.rev>:first-child{order:0}}
+.big{font:800 clamp(24px,2.8vw,36px)/1.2 var(--h);letter-spacing:-.02em;margin:0 0 16px}
+.quote{border-radius:26px;padding:clamp(28px,4vw,44px);background:radial-gradient(60% 80% at 85% 0%,rgba(140,198,63,.45),transparent 60%),linear-gradient(140deg,#0b6b43,#06472c);color:#fff;box-shadow:0 30px 60px rgba(6,71,44,.22)}
+.quote p{font:800 clamp(22px,2.4vw,30px)/1.25 var(--h);margin:0;color:#fff}.quote small{display:block;margin-top:16px;color:#cdeedb;font-size:14px}
+.chk{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.chk li{display:flex;gap:12px;align-items:flex-start;background:light-dark(#fff,#13261d);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:14px;padding:12px 16px;font-size:15.5px}
+.chk li::before{content:"";flex:none;width:20px;height:20px;margin-top:1px;border-radius:50%;background:#0b6b43 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.callout{margin-top:28px;border-radius:20px;padding:20px 24px;background:light-dark(#eef8f1,#13261d);border-left:5px solid #8cc63f;font-size:16px}
+.callout b{font-family:var(--h)}
+.qs{display:flex;flex-direction:column;gap:10px;background:light-dark(#f2f8f4,#0f1d17);border-radius:26px;padding:22px;border:1px solid light-dark(#e3efe7,#22382d)}
+.qs .q{align-self:flex-end;max-width:85%;background:#0b6b43;color:#fff;padding:11px 16px;border-radius:18px 18px 5px 18px;font-size:15.5px}
+.qs .q.b{align-self:flex-start;background:light-dark(#fff,#13261d);color:var(--ink);border:1px solid var(--line);border-radius:18px 18px 18px 5px}
+.qs .who{font:700 12.5px var(--h);color:var(--mute)}
+</style>
+<section class="phd" id="top"><div class="w">
+  <div><div class="crumb"><a href="index.html">Home</a> / Vision and impact</div><h1>A digital health ecosystem for before, during and after care.</h1><p>Where Saathi is heading, how we will measure success, and how we protect the people we serve.</p></div>
+  <figure><img src="media/ai-phone.jpg" alt="Saathi AI chat on a phone"></figure>
+</div></section>
+
+<!-- APP -->
+<section class="sec" id="app"><div class="w">
+  <div class="kick">Sehat Sahara Health App</div>
+  <h2>From a WhatsApp companion to a community health platform.</h2>
+  <p class="lead">We envision expanding Saathi into a multilingual mobile app that connects rural users with health knowledge and appropriate healthcare support.</p>
+
+  <div class="two">
+    <figure><img src="media/ai-robot.jpg" alt="Saathi AI robot answering health questions" loading="lazy"></figure>
+    <div><p class="big">Planned future features</p><ul class="chk"><li>AI-powered health information in Sindhi, Urdu and English</li><li>Audio-based health education for users with limited reading literacy</li><li>Adolescent and women's health learning modules</li><li>HIV and TB awareness resources</li><li>Verified health information reviewed by qualified professionals</li><li>Healthcare facility and referral information</li><li>Community health camp announcements</li><li>Optional appointment and referral navigation</li><li>Privacy-conscious access and data protection</li></ul></div>
+  </div>
+  <p class="callout"><b>The app will not replace hospitals or medical professionals.</b> It will help people navigate the information and support available to them, before, during and after they seek healthcare.</p>
+</div></section>
+
+<!-- IMPACT -->
+<section class="sec" id="impact" style="background:var(--mint)"><div class="w">
+  <div class="kick">Our impact and reach</div>
+  <h2>Building from community knowledge towards measurable health equity.</h2>
+  <p class="lead">We measure success through more than website visits or chatbot conversations.</p>
+
+  <div class="cgrid" style="--c:3"><div class="cd"><span class="tg2">We will measure</span><h3>Digital access</h3><p>People accessing Saathi and local-language information.</p></div><div class="cd"><span class="tg2">We will measure</span><h3>Health literacy</h3><p>Improvements in knowledge about HIV, TB and preventive health.</p></div><div class="cd"><span class="tg2">We will measure</span><h3>Women's participation</h3><p>Women and girls participating in learning sessions.</p></div><div class="cd"><span class="tg2">We will measure</span><h3>Stigma reduction</h3><p>Changes in attitudes and willingness to seek health support.</p></div><div class="cd"><span class="tg2">We will measure</span><h3>Healthcare access</h3><p>Referrals and connections to qualified providers.</p></div><div class="cd"><span class="tg2">We will measure</span><h3>Community engagement</h3><p>Youth advocates, male allies and local partnerships.</p></div></div>
+  <div class="quote" style="margin-top:24px"><p>Our reach will be measured by the confidence people gain, the misinformation they overcome and the support they can access.</p><small>We will publish verified reach and outcome figures as our programmes develop. We will not present planned targets as achieved impact.</small></div>
+</div></section>
+
+<!-- TRUST -->
+<style>
+.tg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:36px}
+.tg div{border-radius:14px;padding:20px 18px;background:var(--alt);font:700 16px/1.35 var(--h);border-top:4px solid var(--g)}
+.tech{margin-top:30px}
+@media(max-width:1000px){.tg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="trust"><div class="w">
+  <div class="kick">Privacy, safety and technology</div>
+  <h2>Trust is the foundation, not a feature.</h2>
+  <div class="tg" id="tg"></div>
+  <div class="chips tech" aria-label="Technology"><span class="chip">Multilingual AI</span><span class="chip">Reviewed knowledge base</span><span class="chip">Grounded answers (RAG)</span><span class="chip">Verified directory</span><span class="chip">Human escalation</span><span class="chip">Low bandwidth</span><span class="chip">Voice (planned)</span></div>
+</div></section>
+
+<!-- ROADMAP -->
+<style>
+.road{background:var(--gd);color:#fff}.road .kick{color:var(--soft)}
+.ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.ph div{border-radius:var(--r);padding:24px 22px;background:#0b5a39;border:1px solid #1c7a52}
+.ph div.now{background:#fff;color:var(--ink);border-color:#fff}
+.ph small{display:inline-block;font:700 13px var(--h);color:var(--soft);margin-bottom:10px}
+.ph .now small{color:var(--g)}
+.ph ul{padding-left:18px;margin:12px 0 0;font-size:15px;color:#d6f1e1}.ph .now ul{color:#41544b}
+.ph li{margin-bottom:6px}
+@media(max-width:1000px){.ph{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ph{grid-template-columns:1fr}}
+</style>
+<section class="sec road" id="roadmap"><div class="w">
+  <div class="kick">Roadmap</div>
+  <h2>Where we are, and where we are going.</h2>
+  <div class="ph" id="ph"></div>
+</div></section>
+
+<!-- FINAL CTA -->
+<style>
+.fin{background:transparent;color:#fff;text-align:center;padding-bottom:0}
+.fin .w{background:radial-gradient(60% 80% at 80% 0%,rgba(140,198,63,.45),transparent 60%),linear-gradient(140deg,#0b6b43,#06472c);border-radius:34px;padding:clamp(48px,7vw,84px) clamp(22px,4vw,48px);box-shadow:0 30px 70px rgba(6,71,44,.25);width:calc(100% - clamp(24px,6vw,80px))}
+.fin h2{font-size:clamp(30px,4.4vw,52px);max-width:20ch;margin:0 auto 18px;color:#fff}
+.fin p{max-width:60ch;margin:0 auto 28px;color:#d6f1e1;font-size:18px}
+.fin .btns{justify-content:center}.fin .btn.wt{background:#fff;color:#0b5a37}.fin .btn.o{color:#fff}
+</style>
+<section class="sec fin"><div class="w">
+  <h2>Let's make health a conversation everyone can be part of.</h2>
+  <p>Whether you are a healthcare professional, technology innovator, researcher, youth leader, development organisation or funder, there is a role for you.</p>
+  <div class="btns"><a class="btn wt" href="partner.html#contact">Partner with us</a><a class="btn o" href="partner.html#invest">Support our work</a><a class="btn o" href="#saathi">Connect with Saathi</a></div>
+</div></section>
+
+<!-- FOOTER -->
+<style>
+footer{background:#042a1a;color:#b9dcc8;font-size:15px;padding:60px 0 32px;margin-top:clamp(60px,8vw,110px)}
+footer .g{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:32px}
+footer .brand{color:#fff;font:800 24px var(--h);text-decoration:none}footer .brand span{color:#c9f0d8}
+footer h4{color:#fff;font:700 15px var(--h);margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin-bottom:10px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+footer .tagl{font:700 16px var(--h);color:#fff;margin:16px 0 8px}
+footer .disc{margin-top:40px;padding-top:22px;border-top:1px solid #154a32;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){footer .g{grid-template-columns:1fr 1fr}footer .g>div:first-child{grid-column:1/-1}}
+</style>
+<footer><div class="w">
+  <div class="g">
+    <div><a class="brand" href="index.html">Sehat Sahara <span>AI</span></a><p class="tagl">Health Without Shame. Knowledge Without Barriers. Care Without Judgement.</p><p style="max-width:44ch;margin:0">A youth-led community health innovation initiative from Sindh, Pakistan.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="work.html">Our work</a></li><li><a href="index.html#about">About us</a></li><li><a href="index.html#meet">Meet Saathi</a></li><li><a href="community.html#camps">Community health camps</a></li><li><a href="community.html#stories">Impact and stories</a></li></ul></div>
+    <div><h4>Get involved</h4><ul><li><a href="partner.html">Partnerships</a></li><li><a href="partner.html#invest">Support our work</a></li><li><a href="partner.html#contact">Contact</a></li><li><a href="partner.html#faq">FAQ</a></li><li><a href="approach.html#trust">Privacy and safety</a></li></ul></div>
+  </div>
+  <div class="disc"><p style="margin:0;max-width:80ch">Disclaimer: Sehat Sahara AI and Saathi provide health education and information support. They are not substitutes for medical consultation, diagnosis, testing, treatment or emergency care. In an emergency, call 1122.</p><p style="margin:0">© 2026 Sehat Sahara AI</p></div>
+</div></footer>
+
+<!-- THEME LAYER: light, airy, card based -->
+<style>
+:root{--sh:0 12px 34px light-dark(rgba(16,80,45,.09),rgba(0,0,0,.35));--mint:light-dark(#f2f9f4,#0f1d16);--alt:light-dark(#f2f9f4,#0f1d16)}
+body{background:light-dark(#fbfdfb,#0b1510)}
+/* floating nav */
+header.nav{background:transparent;border:0;backdrop-filter:none;padding:12px 0 0;position:sticky}
+.nav .w{background:light-dark(rgba(255,255,255,.86),rgba(19,38,29,.9));backdrop-filter:blur(14px);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:20px;box-shadow:var(--sh);height:66px;width:calc(100% - 24px);max-width:1200px}
+.nav .btn.p{border-radius:14px;min-height:46px}
+@media(max-width:1060px){.nav.open ul{top:84px;left:12px;right:12px;border-radius:20px;border:1px solid var(--line);box-shadow:var(--sh)}}
+.hero{margin-top:-78px;padding-top:78px}
+/* badges and centered section headers */
+.kick{display:inline-block;background:light-dark(rgba(11,107,67,.09),rgba(127,216,166,.12));color:var(--tint);padding:6px 14px;border-radius:999px;font-size:14px}
+.w>.kick{display:table;margin:0 auto 14px}
+.w>h2,.w>.lead{text-align:center;margin-left:auto;margin-right:auto}
+.w>h2{max-width:22ch}
+.fhead{flex-direction:column;align-items:center;text-align:center}
+.btn{border-radius:14px}
+.chip{background:light-dark(#f2f8f4,#13261d);box-shadow:none;cursor:default;display:inline-flex;align-items:center;gap:8px}.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:#8cc63f;flex:none}.panel .chip::before{display:none}
+/* section grounds: all light */
+.bar,.find,.intel,.faq,.saathi,.human{background:var(--mint)}
+.road{background:light-dark(#fff,#0b1510);color:var(--ink)}
+.saathi,.human{color:var(--ink)}
+.saathi .lead,.human .lead{color:var(--mute)}
+.saathi .kick,.human .kick,.road .kick{color:var(--tint)}
+.saathi .chip,.human .chip{background:light-dark(#fff,#13261d);border-color:var(--line);color:var(--ink)}
+.human h3{color:var(--ink)}
+.note{color:var(--mute)}
+.reel figure,.vids2 figure{box-shadow:var(--sh);border:4px solid light-dark(#fff,#13261d)}
+/* cards */
+.stat{background:light-dark(#fff,#13261d);box-shadow:var(--sh);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:22px;text-align:center}
+.stat.dk{background:linear-gradient(140deg,#0b6b43,#159457);color:#fff;border:0}.stat.dk b{color:#fff}.stat.dk small{color:#d6f1e1}
+.tb figure{border-radius:22px}
+.tb>div{background:light-dark(#fff,#13261d);box-shadow:var(--sh);border-radius:22px;border:1px solid light-dark(#e6f1ea,#22382d)}
+.tb .kick{align-self:flex-start}
+.vg div{box-shadow:var(--sh);border-radius:18px;border-color:light-dark(#e6f1ea,#22382d)}
+.bar figure{border-radius:26px;box-shadow:var(--sh);border:4px solid light-dark(#fff,#13261d)}
+.path li{background:light-dark(#fff,#13261d);box-shadow:var(--sh);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:22px;text-align:center}
+.path li::before{margin:0 auto 16px}
+.area{border-radius:24px;box-shadow:var(--sh)}
+.tabs{justify-content:center;background:light-dark(#fff,#13261d);box-shadow:var(--sh);border-radius:999px;padding:6px;width:max-content;max-width:100%;margin:30px auto 0}
+.tabs button{border:0;background:transparent}
+.panel figure{border-radius:24px;box-shadow:var(--sh)}
+.nav-ui{border-radius:26px;box-shadow:var(--sh)}
+.steps{text-align:center}
+.steps li::before{margin:0 auto 18px}
+.steps li::after{left:calc(50% + 28px);right:calc(-50% + 28px)}
+@media(max-width:900px){.steps{text-align:left}.steps li::before{margin:0}.steps li::after{left:27px;right:auto}}
+.strip .fv{border-radius:22px;box-shadow:var(--sh)}
+.flow li{border-radius:18px;box-shadow:var(--sh);border-color:light-dark(#e6f1ea,#22382d);text-align:center}
+.flow li:nth-child(n+4){background:linear-gradient(140deg,#0b6b43,#159457)}
+.pub{text-align:center}.pub .chips{justify-content:center}
+.priv{background:linear-gradient(140deg,#0b6b43,#159457);border-radius:22px;text-align:left}
+.tg div{background:light-dark(#fff,#13261d);box-shadow:var(--sh);border:1px solid light-dark(#e6f1ea,#22382d);border-top:4px solid var(--lime);border-radius:18px;text-align:center}
+.tech{justify-content:center}
+.ph div{background:light-dark(#fff,#13261d);border:1px solid light-dark(#e6f1ea,#22382d);box-shadow:var(--sh);border-radius:22px;color:var(--ink)}
+.ph small{color:var(--tint)}.ph ul{color:var(--mute)}
+.ph div.now{background:linear-gradient(140deg,#0b6b43,#159457);color:#fff;border:0}
+.ph .now small{color:var(--soft)}.ph .now ul{color:#d6f1e1}
+form.cx{background:light-dark(#fff,#13261d);box-shadow:var(--sh);border:1px solid light-dark(#e6f1ea,#22382d);border-radius:26px}
+#faqs{display:grid;gap:12px}
+details{background:light-dark(#fff,#13261d);border:1px solid light-dark(#e6f1ea,#22382d)!important;border-radius:18px;box-shadow:var(--sh);padding:0 22px}
+summary::after{right:0}
+/* closing card */
+.fin{background:transparent;color:#fff;padding-bottom:0}
+.fin .w{background:radial-gradient(60% 80% at 80% 0%,rgba(140,198,63,.45),transparent 60%),linear-gradient(140deg,#0b6b43,#06472c);border-radius:34px;padding:clamp(48px,7vw,84px) clamp(22px,4vw,48px);box-shadow:0 30px 70px rgba(6,71,44,.25);width:calc(100% - clamp(24px,6vw,80px))}
+.fin .ur{color:var(--soft)}
+.fin .btn.wt{background:#fff;color:var(--gd)}.fin .btn.wt:hover{background:var(--soft)}
+.fin .btn.o{color:#fff}
+.fin .ajrak{display:none}
+footer{margin-top:clamp(60px,8vw,110px)}
+</style>
+<style>
+.panel .chips{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;justify-content:stretch}
+.panel .chip{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px 14px;border-radius:14px;font-weight:700;font-size:15px;background:light-dark(#fff,#13261d);border:1px solid light-dark(#dcefe2,#22382d);box-shadow:var(--sh)}
+.panel .chip{border-left:4px solid #8cc63f}
+@media(max-width:640px){.panel .chip{font-size:14px;min-height:48px;padding:8px 10px}}
+@media(max-width:640px){
+.tabs{display:grid!important;grid-template-columns:1fr 1fr;width:100%!important;border-radius:20px!important;overflow:visible!important;gap:6px!important;padding:6px!important}
+.tabs button{margin:0!important;width:100%;border-radius:14px!important;padding:10px 8px!important;font-size:15px!important;white-space:normal;text-align:center}
+.panel{padding-top:20px!important}
+.panel .q{text-align:center;font-size:24px!important}
+.panel .chips{justify-content:center}
+}
+</style>
+<script>
+{
+/* Set your inbox here to make the contact form open an email */
+const CONTACT_EMAIL = "";
+
+const $ = s => document.querySelector(s) || document.createElement("div");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* nav */
+const nav = $("#nav"), menu = $("#menu");
+const setNav = o => { nav.classList.toggle("open", o); menu.setAttribute("aria-expanded", o); menu.setAttribute("aria-label", o ? "Close menu" : "Open menu"); };
+menu.addEventListener("click", e => { e.stopPropagation(); setNav(!nav.classList.contains("open")); });
+document.querySelectorAll("#drawer a, #links a").forEach(a => a.addEventListener("click", () => setNav(false)));
+document.addEventListener("click", e => { if (nav.classList.contains("open") && !nav.contains(e.target)) setNav(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setNav(false); menu.focus(); } });
+addEventListener("resize", () => { if (innerWidth > 1000) setNav(false); });
+const onSc = () => nav.classList.toggle("sc", scrollY > 10); addEventListener("scroll", onSc, { passive: true }); onSc();
+
+
+/* barriers */
+const vg = [["Girls","don't know whom to ask about periods or puberty."],["Women","delay care for fear of judgement."],["Men","avoid TB tests because of stigma."],["Families","don't know which facility offers testing."],["Online","there is no way to tell which local service is real."],["Distance","brings transport costs and unreliable referrals."]];
+$("#vg").innerHTML = vg.map(([a, b]) => `<div><b>${a}</b><p>${b}</p></div>`).join("");
+
+/* lazy videos: load and play only while visible */
+const vidObs = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; if (!reduce) v.play().catch(() => {}); }
+  else v.pause();
+}), { rootMargin: "120px" });
+
+/* field strip */
+const clips = [["0782","A grandmother brought in by wheelchair"],["0784","The long walk from the gate"],["0788","Waiting in the shade"],["0785","Families wait in the heat"],["0766","A crowded waiting hall"],["0769","Registration slip in hand"],["0767","Front desk registration"],["0768","Recording patient details"],["0776","A female doctor sees women patients"],["0775","Waiting to be called"],["0771","Paperwork in hand"],["0772","Digital X-ray for TB screening"],["0773","Reviewing the scan"],["0777","Preparing samples"],["0774","Health workers on duty"],["0778","Completing a referral"]];
+$("#strip").innerHTML = clips.map(([id, c]) => `<figure><div class="fv"><video data-src="media/clip-${id}.mp4" poster="media/clip-${id}.jpg" muted loop playsinline preload="none" aria-label="${esc(c)}"></video></div><figcaption>${esc(c)}</figcaption></figure>`).join("");
+const strip = $("#strip");
+const step = d => strip.scrollBy({ left: d * strip.clientWidth * .8, behavior: reduce ? "auto" : "smooth" });
+$("#prev").onclick = () => step(-1); $("#next").onclick = () => step(1);
+strip.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
+document.querySelectorAll("video[data-src]").forEach(v => vidObs.observe(v));
+
+/* who we serve */
+const groups = [
+  ["Rural women","Care shouldn't depend on permission or long journeys.","0776",["Reproductive health","Maternal care referrals","TB and HIV awareness","Emotional wellbeing","Female facilitators","Navigator support"]],
+  ["Adolescent girls","Accurate information before a concern becomes a crisis.","0782",["Menstrual health","Puberty","Nutrition","Mental wellbeing","Myth busting","Safe trusted adults"]],
+  ["Men and boys","Silence should never become a barrier to treatment.","0769",["TB screening","HIV prevention","Preventive care","Help seeking","Occupational health","Partners in healthier homes"]],
+  ["Families","Better decisions begin with reliable information.","0784",["Common concerns","Local services","Preparing for visits","Caring for elders","Heat and flood risks","When to get urgent help"]]];
+$("#tabs").innerHTML = groups.map((g, i) => `<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${i === 0}" tabindex="${i ? -1 : 0}">${g[0]}</button>`).join("");
+$("#panels").innerHTML = groups.map((g, i) => `<div class="panel" role="tabpanel" id="p${i}" aria-labelledby="t${i}" ${i ? "hidden" : ""}><figure><img src="media/clip-${g[2]}.jpg" alt="" loading="lazy"></figure><div><p class="q">${g[1]}</p><div class="chips">${g[3].map(x => `<span class="chip">${x}</span>`).join("")}</div></div></div>`).join("");
+const tabBtns = [...document.querySelectorAll("#tabs button")];
+const sel = i => { tabBtns.forEach((b, j) => { b.setAttribute("aria-selected", i === j); b.tabIndex = i === j ? 0 : -1; $("#p" + j).hidden = i !== j; }); tabBtns[i].focus(); };
+tabBtns.forEach((b, i) => { b.onclick = () => sel(i); b.onkeydown = e => { if (e.key === "ArrowRight") sel((i + 1) % 4); if (e.key === "ArrowLeft") sel((i + 3) % 4); }; });
+
+/* trust */
+const trust = ["Only the data we need","Consent in plain language","We never sell health data","Support records kept separate","Extra care for sensitive topics","Clear when you talk to AI","No diagnosis or prescriptions","Reviewed for accuracy and bias","Safeguarding for adolescents","Human help always available"];
+$("#tg").innerHTML = trust.map(t => `<div>${t}</div>`).join("");
+
+/* roadmap */
+const phases = [["Phase 1 · We are here","Co-design",["Community consultations","Service mapping","Safety framework","Prototype testing"]],["Phase 2","First product",["Saathi chatbot","TB and HIV library","Pilot directory","Basic referrals"]],["Phase 3","Connected care",["Navigator network","Voice access","Health camps","Insight dashboard"]],["Phase 4","Evidence and scale",["Access reports","Research evaluation","Saathi app","More districts"]]];
+$("#ph").innerHTML = phases.map((p, i) => `<div class="${i ? "" : "now"}"><small>${p[0]}</small><h3>${p[1]}</h3><ul>${p[2].map(x => `<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+/* faq */
+const faqs = [
+  ["What is Sehat Sahara AI?","A community health access platform combining multilingual health information, local care navigation and human support."],
+  ["Is it working right now?","Not yet. We are in the concept and development stage. Features will be announced only once they are confirmed."],
+  ["Does Saathi diagnose diseases?","No. It gives educational information and helps you find care. Diagnosis and treatment come from qualified professionals."],
+  ["Will it work in Sindhi and Urdu?","Yes. Sindhi, Urdu and Roman Urdu are part of the design, tested with local users. Voice access is planned."],
+  ["Is it only for women?","No. It is for women, girls, men, boys and families."],
+  ["How is my information protected?","We collect only what is needed, ask for consent, use strict access controls and never sell personal health data."]];
+$("#faqs").innerHTML = faqs.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+
+/* contact form */
+$("#cx").addEventListener("submit", e => {
+  e.preventDefault();
+  const n = $("#n").value.trim(), em = $("#e").value.trim(), fe = $("#fe");
+  if (!n || !/^\S+@\S+\.\S+$/.test(em)) { fe.hidden = false; fe.textContent = !n ? "Please add your name." : "Please enter a valid email address."; (!n ? $("#n") : $("#e")).focus(); return; }
+  fe.hidden = true;
+  const old = $("#cx .ok"); if (old) old.remove();
+  const body = `Name: ${n}\nOrganisation: ${$("#o").value}\nEmail: ${em}\nInterest: ${$("#t").value}\n\n${$("#msg").value}`;
+  if (CONTACT_EMAIL) {
+    location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Sehat Sahara AI: " + $("#t").value)}&body=${encodeURIComponent(body)}`;
+    $("#cx").insertAdjacentHTML("beforeend", `<p class="ok">Your email app should open with the message ready for ${esc(CONTACT_EMAIL)}.</p>`);
+  } else {
+    $("#cx").insertAdjacentHTML("beforeend", `<p class="ok">Thank you, ${esc(n)}. Our inbox is being set up, so please keep a copy of your message for now.</p>`);
+  }
+});
+
+/* Saathi chat preview */
+const msgs = $("#msgs");
+const greet = {
+  ru: "Assalam o Alaikum! Main Saathi hoon. Neeche koi topic chunein.",
+  sd: "<span class='sd' lang='sd'>السلام عليڪم! آئون ساٿي آهيان، توهان جو صحت جو ساٿي. پنهنجو سوال لکو.</span>"};
+const qa = [
+  { k: "TB", q: "Mujhe do hafton se khansi hai. Kya karun?", m: /khans|cough|tb|balgham|khaansi/i,
+    a: "Do hafte se zyada khansi ho to doctor se check karwayein. Yeh TB ho sakti hai, lekin sirf khansi se diagnosis nahi hota. Kya main qareeb TB testing dhoondoon?", link: true },
+  { k: "HIV", q: "Kya HIV kisi ke saath khana khane se hota hai?", m: /hiv|aids|eidz/i,
+    a: "Nahi. HIV saath khana khane, haath milane ya galay milne se nahi phailta. Koi fikar ho to doctor se baat karein." },
+  { k: "Women's health", q: "Mujhe apni menstrual health ke bare mein baat karne mein sharm aati hai.", m: /menstru|period|haiz|mahwari|sharm|pregnan|hamal/i,
+    a: "Is mein sharm ki koi baat nahi. Yeh aam sehat ka topic hai. Aap yahan aaram se poochein." },
+  { k: "Find care", q: "Mere ilaqay mein HIV testing kahan hoti hai?", m: /kahan|ilaq|hospital|clinic|near|qareeb|lab|doctor/i,
+    a: "Apna district batayein. Main sirf verified services dikhaunga.", link: true },
+  { k: "Talk to a person", q: "Mujhe kisi real person se baat karni hai.", m: /person|insan|insaan|human|baat karni|counsel/i,
+    a: "Bilkul. Main aapko ek trained navigator tak pohanchata hoon." },
+  { k: "Privacy", q: "Kya meri baatein private rahengi?", m: /privacy|private|raaz|secret|data/i,
+    a: "Ji haan. Hum sirf zaroori maloomat lete hain aur aapka health data kabhi nahi bechte." }];
+const add = (html, who, cls = "") => { const d = document.createElement("div"); d.className = `m ${who} ${cls}`; d.innerHTML = html; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; return d; };
+let busy = false;
+const reply = text => {
+  busy = true;
+  const t = add(`<span class="typing" aria-label="Saathi is typing"><i></i><i></i><i></i></span>`, "b");
+  setTimeout(() => { t.innerHTML = text; msgs.scrollTop = msgs.scrollHeight; busy = false; }, reduce ? 0 : 900);
+};
+const ask = (q, item) => {
+  if (busy) return;
+  add(esc(q), "u");
+  if (!item && /^(salam|assalam|aoa|hi|hello)/i.test(q.trim())) return reply("Wa Alaikum Assalam! Aap kis bare mein jaanna chahte hain?");
+  const hit = item || qa.find(x => x.m.test(q));
+  if (hit) reply(esc(hit.a));
+  else reply("Yeh preview sirf kuch topics jaanta hai. Emergency mein 1122 par call karein.");
+};
+const start = l => { msgs.innerHTML = ""; add(greet[l], "b", l === "ru" ? "" : "rtl"); };
+add(greet.ru, "b");
+const a2 = [...document.querySelectorAll("[data-ask2]")];
+let demoOn = !reduce, demoT = [];
+const stopDemo = () => { demoOn = false; demoT.forEach(clearTimeout); demoT = []; busy = false; const t = $("#dtag"); if (t) t.innerHTML = "Your turn"; const d = $("#dtype"); d.textContent = "Tap a topic below"; d.classList.remove("on"); };
+a2.forEach(b => b.addEventListener("click", () => { if (demoOn) stopDemo(); if (busy) return; a2.forEach(x => x.setAttribute("aria-pressed", x === b)); msgs.innerHTML = ""; add(greet.ru, "b"); const x = qa[b.dataset.ask2]; ask(x.q, x); }));
+{ const seq = [0, 1, 2, 3], dt = $("#dtype"), send = document.querySelector(".inp3 b"); let k = 0, vis = false;
+  const later = (f, ms) => demoT.push(setTimeout(() => { if (demoOn) f(); }, ms));
+  const play = () => { if (!demoOn) return; if (!vis) { later(play, 800); return; }
+    const x = qa[seq[k % seq.length]]; k++;
+    a2.forEach(b => b.setAttribute("aria-pressed", +b.dataset.ask2 === seq[(k - 1) % seq.length]));
+    msgs.innerHTML = ""; add(greet.ru, "b"); dt.textContent = ""; dt.classList.add("on");
+    let i = 0; const typeIt = () => { dt.textContent = x.q.slice(0, ++i); if (i < x.q.length) later(typeIt, 45); else later(() => { send.classList.add("hit"); later(() => send.classList.remove("hit"), 150); dt.textContent = ""; add(esc(x.q), "u"); busy = true; const t = add(`<span class="typing" aria-label="Saathi is typing"><i></i><i></i><i></i></span>`, "b"); later(() => { t.innerHTML = esc(x.a); busy = false; msgs.scrollTop = msgs.scrollHeight; later(play, 3800); }, 1100); }, 350); };
+    later(typeIt, 500); };
+  if (demoOn) { const demoObs = new IntersectionObserver(es => { vis = es[0].isIntersecting; }); demoObs.observe($("#msgs")); later(play, 900); } }
+
+/* hero: typing line */
+{ const words = ["in Sindhi.","in Roman Urdu.","in English.","without judgement."]; const tw = document.getElementById("tw"); let wi = 0;
+  if (tw && !reduce) { const cycle = () => { const w = words[wi]; let i = 0; const typeIt = () => { tw.textContent = w.slice(0, ++i); if (i < w.length) setTimeout(typeIt, 60); else setTimeout(() => { wi = (wi + 1) % words.length; cycle(); }, 1800); }; typeIt(); }; setTimeout(cycle, 1800); } }
+/* hero: waveform delays */
+document.querySelectorAll(".wave i").forEach((b, i) => { b.style.animationDelay = (-(i * 0.09) % 1.2) + "s"; b.style.animationDuration = (0.9 + (i % 5) * 0.12) + "s"; });
+/* hero: AI network canvas */
+if (document.getElementById("net")) { const cv = document.getElementById("net"), cx = cv.getContext("2d"); let W = 0, H = 0, pts = [], run = false;
+  const dark = () => matchMedia("(prefers-color-scheme: dark)").matches && document.documentElement.dataset.theme !== "light" || document.documentElement.dataset.theme === "dark";
+  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); const n = Math.round(Math.min(70, W * H / 16000)); pts = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35 })); };
+  const draw = () => { cx.clearRect(0, 0, W, H); const c = "255,255,255";
+    for (let i = 0; i < pts.length; i++) { const p = pts[i]; for (let j = i + 1; j < pts.length; j++) { const q = pts[j], dx = p.x - q.x, dy = p.y - q.y, d = Math.hypot(dx, dy); if (d < 130) { cx.strokeStyle = `rgba(${c},${(1 - d / 130) * .22})`; cx.lineWidth = 1; cx.beginPath(); cx.moveTo(p.x, p.y); cx.lineTo(q.x, q.y); cx.stroke(); } }
+      cx.fillStyle = `rgba(${c},.45)`; cx.beginPath(); cx.arc(p.x, p.y, 2, 0, 7); cx.fill(); } };
+  const tick = () => { if (!run) return; for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; } draw(); requestAnimationFrame(tick); };
+  size(); draw();
+  const netRo = new ResizeObserver(() => { size(); draw(); }); netRo.observe(cv);
+  if (!reduce) { const netObs = new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !run) { run = true; tick(); } else if (!v) run = false; }); netObs.observe(cv); } }
+
+}
+</script>
+
+<!-- MOTION LAYER (inspired by Saheli) -->
+<style>
+#ldr{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:radial-gradient(60% 60% at 50% 40%,#13894f 0,#0a5f3b 60%,#063f27);color:#fff;transition:opacity .5s,visibility .5s}
+#ldr.done{opacity:0;visibility:hidden}
+#ldr .in{text-align:center;width:min(320px,80vw)}
+#ldr .lg{font:800 34px/1 var(--h);letter-spacing:-.02em}#ldr .lg span{color:#a6f57f}
+#ldr .tg{font-size:15px;color:#cdeedb;margin:10px 0 26px}
+#ldr .pb{height:6px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+#ldr .pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8cc63f,#d7ffb5);border-radius:6px}
+#ldr .pc{display:flex;justify-content:space-between;margin-top:10px;font:700 13px var(--h);color:#cdeedb}
+#sp{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#0b6b43,#8cc63f);z-index:80}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.on{opacity:1;transform:none}
+.js .hb .w>div:first-child>*{opacity:0;transform:translateY(22px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.js .hb h1>span.l1{display:flex!important}.hb .bot{display:block}
+.js .hb h1>span{display:inline-block;opacity:0;transform:translateY(22px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.js .hb .duo{opacity:0;transform:translateX(40px);animation:sl 1s cubic-bezier(.2,.7,.2,1) .5s forwards}
+@keyframes up{to{opacity:1;transform:none}}@keyframes sl{to{opacity:1;transform:none}}
+.arch img{animation:bob 6s ease-in-out infinite}@keyframes bob{50%{transform:translate(-50%,-8px)}}
+.tick{overflow:hidden;background:#0b3d22;color:#e3f7d6;padding:14px 0;border-block:1px solid rgba(255,255,255,.08)}
+.tick .tr{display:flex;gap:44px;width:max-content;animation:mq 32s linear infinite;font:700 16px var(--h);white-space:nowrap}
+.tick .tr span{display:inline-flex;align-items:center;gap:44px}.tick .tr span::after{content:"";width:8px;height:8px;border-radius:50%;background:#8cc63f}
+.tick:hover .tr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.why3 div,.stat,.vg div,.path li,.tg div,.ph div,.flow li,.exp a,.area,.steps li{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.why3 div:hover,.stat:hover,.vg div:hover,.path li:hover,.tg div:hover,.ph div:hover,.flow li:hover,.area:hover{transform:translateY(-6px);box-shadow:0 22px 44px light-dark(rgba(16,80,45,.16),rgba(0,0,0,.45))}
+.btn.p,.btn.wt{position:relative;overflow:hidden}
+.btn.p::after,.btn.wt::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn.p:hover::after,.btn.wt:hover::after{left:130%}
+@media (prefers-reduced-motion:reduce){#ldr{display:none}.js .rv,.js .hb .w>div:first-child>*,.js .hb h1>span,.js .hb .duo{opacity:1!important;transform:none!important;animation:none!important}.tick .tr{animation:none}}
+</style>
+<div id="sp" aria-hidden="true"></div>
+<script>
+{
+const rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* loader: once per visit */
+let seen = false; try { seen = sessionStorage.getItem("ss-ldr") === "1"; sessionStorage.setItem("ss-ldr", "1"); } catch (e) {}
+const ldr = document.getElementById("ldr");
+if (ldr) { if (seen || rm) ldr.remove(); else { const bar = ldr.querySelector(".pb i"), pc = ldr.querySelector(".pc b"); const t0 = performance.now(), dur = 1300;
+  const stepL = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); bar.style.width = (e * 100) + "%"; pc.textContent = Math.round(e * 100) + "%"; if (k < 1) requestAnimationFrame(stepL); else setTimeout(() => { ldr.classList.add("done"); setTimeout(() => ldr.remove(), 600); }, 200); };
+  requestAnimationFrame(stepL); } }
+/* hero stagger delays */
+document.querySelectorAll(".hb .w>div:first-child>*").forEach((el, i) => el.style.animationDelay = (seen || !ldr ? .1 : 1.4) + i * .12 + "s");
+document.querySelectorAll(".hb h1>span").forEach((el, i) => el.style.animationDelay = (seen || !ldr ? .2 : 1.5) + i * .12 + "s");
+const duo = document.querySelector(".hb .duo"); if (duo && ldr && !seen) duo.style.animationDelay = "1.7s";
+/* scroll reveal with stagger */
+const groups = [".cgrid>*", ".qs .q", ".chk li", ".why3 div", ".stat", ".vg div", ".path li", ".area", ".exp a", ".tg div", ".ph div", ".flow li", "#faqs details", ".steps li", ".chips .chip", ".panel figure", ".strip figure", "form.cx"];
+const singles = [".sec .w>.kick", ".sec .w>h2", ".sec .w>.lead", ".sec .w>div>.kick", ".sec .w>div>h2", ".sec .w>div>.lead", ".tb", ".bar figure", ".vids2 figure", ".aiv", ".priv", ".fin .w", ".phd .w>div", ".phd figure"];
+const els = [];
+groups.forEach(sel => { const parents = new Map(); document.querySelectorAll(sel).forEach(el => { const p = el.parentElement; const n = parents.get(p) || 0; parents.set(p, n + 1); el.style.setProperty("--d", Math.min(n, 8) * .08 + "s"); el.classList.add("rv"); els.push(el); }); });
+singles.forEach(sel => document.querySelectorAll(sel).forEach(el => { if (!el.classList.contains("rv")) { el.classList.add("rv"); els.push(el); } }));
+const rvObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); rvObs.unobserve(e.target); } }), { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+els.forEach(el => rvObs.observe(el));
+/* tabs: reveal content of a panel when it is shown */
+document.querySelectorAll("#tabs button").forEach(t => t.addEventListener("click", () => { const pnl = document.getElementById(t.getAttribute("aria-controls")); if (!pnl) return; pnl.querySelectorAll(".rv").forEach(el => { el.classList.remove("on"); void el.offsetWidth; el.classList.add("on"); }); }));
+/* counters */
+const cObs = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target; cObs.unobserve(el); const raw = el.textContent.trim(), num = parseFloat(raw.replace(/,/g, "")), suf = raw.replace(/[\d,.]/g, ""); if (isNaN(num) || rm) return; const t0 = performance.now(), dur = 1600;
+  const stepC = now => { const k = Math.min(1, (now - t0) / dur), v = Math.round(num * (1 - Math.pow(1 - k, 3))); el.textContent = v.toLocaleString("en-US") + suf; if (k < 1) requestAnimationFrame(stepC); }; el.textContent = "0" + suf; requestAnimationFrame(stepC); }), { threshold: .5 });
+document.querySelectorAll(".stat b").forEach(el => cObs.observe(el));
+/* scroll progress */
+const sp = document.getElementById("sp");
+const onP = () => { const h = document.documentElement.scrollHeight - innerHeight; sp.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`; };
+addEventListener("scroll", onP, { passive: true }); onP();
+}
+</script>
+
+<!-- SAATHI CHAT WINDOW -->
+<style>
+.cdim{position:fixed;inset:0;z-index:95;background:rgba(4,30,18,.4);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.cwin{position:fixed;z-index:96;right:24px;bottom:24px;width:min(410px,calc(100vw - 48px));height:min(720px,calc(100dvh - 48px));display:flex;flex-direction:column;background:light-dark(#fbfdfb,#0f1d17);color:var(--ink);border-radius:30px;overflow:hidden;border:1px solid light-dark(#e3ece6,#22382d);box-shadow:0 40px 90px rgba(4,30,18,.35);opacity:0;visibility:hidden;transform:translateY(24px) scale(.98);transform-origin:100% 100%;transition:opacity .3s,transform .3s cubic-bezier(.2,.7,.2,1),visibility .3s;font-weight:400}
+body.chat-open .cdim,body.chat-open .cwin{opacity:1;visibility:visible;transform:none}
+.chd{display:flex;align-items:center;gap:10px;padding:16px 16px 12px 20px;background:light-dark(#fbfdfb,#0f1d17);position:relative;z-index:2}
+.chd .nm{font:800 18px var(--h);letter-spacing:-.01em}.chd .nm span{color:var(--tint)}
+.chd .st{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mute)}.chd .st::before{content:"";width:7px;height:7px;border-radius:50%;background:#2fbf6b}
+.lsel{margin-left:auto;font:600 13px var(--b);color:var(--ink);background:light-dark(#fff,#13261d);border:1px solid light-dark(#e3ece6,#22382d);border-radius:999px;padding:7px 12px;min-height:36px;cursor:pointer}
+.xb{width:38px;height:38px;border-radius:50%;border:1px solid light-dark(#e3ece6,#22382d);background:light-dark(#fff,#13261d);cursor:pointer;position:relative;flex:none}
+.xb::before,.xb::after{content:"";position:absolute;left:12px;right:12px;top:18px;height:1.8px;background:var(--ink);border-radius:2px;transform:rotate(45deg)}.xb::after{transform:rotate(-45deg)}
+.cbody{flex:1;overflow-y:auto;min-height:0;position:relative;display:flex;flex-direction:column}
+.welcome{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:0 18px 6px;position:relative}
+.welcome::before{content:"";position:absolute;left:50%;top:-40px;width:420px;height:300px;transform:translateX(-50%);background:radial-gradient(closest-side,light-dark(rgba(140,198,63,.28),rgba(140,198,63,.16)),transparent);pointer-events:none}
+.wtop{text-align:center;position:relative;margin:auto 0}
+.wbot{width:66px;height:57px;position:relative;margin:0 auto 14px;animation:wb 4s ease-in-out infinite}
+@keyframes wb{50%{transform:translateY(-6px)}}
+.wbot .h{position:absolute;inset:0;border-radius:42%;background:linear-gradient(160deg,#fff,#d8e6de);box-shadow:inset -4px -6px 10px rgba(0,0,0,.1),0 10px 24px rgba(11,107,67,.2)}
+.wbot .v{position:absolute;left:14%;right:14%;top:24%;bottom:22%;border-radius:40%;background:#0f1a15;display:flex;justify-content:center;align-items:center;gap:18%}.wbot .v i{width:16%;aspect-ratio:1;border-radius:30%;background:#9cf27a;box-shadow:0 0 8px #9cf27a}
+.whi{font:600 17px var(--h);color:var(--mute);margin:0}
+.wq{font:800 clamp(24px,6vw,28px)/1.15 var(--h);letter-spacing:-.02em;margin:6px 0 8px}
+.wsub{font-size:14.5px;color:var(--mute);margin:0 auto;max-width:30ch}
+.whint{font-size:13px;color:var(--mute);margin:24px 2px 10px}
+.sugg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sugg button{text-align:left;background:light-dark(#fff,#13261d);border:1px solid light-dark(#e3ece6,#22382d);border-radius:16px;padding:12px;min-height:96px;cursor:pointer;font:600 13.5px/1.3 var(--b);color:var(--ink);box-shadow:0 6px 16px light-dark(rgba(16,80,45,.06),transparent);display:flex;flex-direction:column;gap:8px;transition:transform .2s,border-color .2s}
+.sugg button:hover{transform:translateY(-2px);border-color:#8cc63f}
+.sugg button em{font-style:normal;font:800 11px var(--h);color:var(--tint);background:light-dark(#e9f6ee,#173a28);padding:3px 8px;border-radius:999px;align-self:flex-start}
+.clist{padding:8px 16px 10px;display:flex;flex-direction:column;gap:10px}
+.cm{max-width:84%;animation:cin .25s ease}
+.cm .bub{padding:12px 15px;border-radius:20px;font-size:15px;line-height:1.5}
+.cm.b .bub{background:light-dark(#fff,#13261d);border:1px solid light-dark(#edf2ee,#22382d);box-shadow:0 6px 16px light-dark(rgba(16,80,45,.06),transparent);border-bottom-left-radius:6px}
+.cm.u{align-self:flex-end}.cm.u .bub{background:#0d5a37;color:#fff;border-bottom-right-radius:6px}
+.cm .bub.rtl{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic",serif}
+.cm.alert .bub{background:light-dark(#fff6e8,#3b2a12);border-color:light-dark(#f2d29b,#6b4c1f)}
+.ctyp{display:inline-flex;gap:4px;padding:2px 0}.ctyp i{width:7px;height:7px;border-radius:50%;background:#9aaba2;animation:cb 1s infinite}.ctyp i:nth-child(2){animation-delay:.15s}.ctyp i:nth-child(3){animation-delay:.3s}
+@keyframes cb{50%{opacity:.3;transform:translateY(-2px)}}@keyframes cin{from{opacity:0;transform:translateY(6px)}}
+.cfoot{padding:8px 14px 12px;background:light-dark(#fbfdfb,#0f1d17)}
+.cqk{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 10px}
+.cqk[hidden]{display:none}
+.cqk button{flex:none;border:1px solid light-dark(#e3ece6,#22382d);background:light-dark(#fff,#13261d);color:var(--ink);border-radius:999px;padding:7px 12px;font:600 13px var(--b);cursor:pointer;min-height:34px}
+.cqk button:hover{border-color:#8cc63f}
+.cform{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 18px;border-radius:999px;background:light-dark(#fff,#13261d);border:1.5px solid light-dark(#cfe3d7,#2a4a39);box-shadow:0 8px 20px light-dark(rgba(16,80,45,.08),transparent);transition:border-color .2s}
+.cform:focus-within{border-color:#0b6b43}
+.cform input{flex:1;border:0;outline:0;background:transparent;font:16px var(--b);color:var(--ink);min-height:40px}
+.csend{width:42px;height:42px;border-radius:50%;border:0;background:linear-gradient(140deg,#0b6b43,#159457);cursor:pointer;position:relative;flex:none;transition:transform .15s}
+.csend::before{content:"";position:absolute;left:13px;top:13px;width:12px;height:12px;border-top:2.4px solid #fff;border-right:2.4px solid #fff}
+.csend::after{content:"";position:absolute;left:12px;top:20px;width:16px;height:2.4px;background:#fff;transform:rotate(-45deg);transform-origin:center}
+.csend:hover{transform:scale(1.06)}.csend:disabled{opacity:.45}
+.cnote{font-size:11.5px;color:var(--mute);text-align:center;margin:8px 0 0}
+@media(max-width:560px){.cwin{inset:0;width:100%;height:100dvh;border-radius:0;border:0}.sugg{grid-template-columns:1fr 1fr 1fr}.sugg button{min-height:88px;font-size:12.5px;padding:10px}}
+</style>
+<div class="cdim" id="cdim"></div>
+<section class="cwin" id="cwin" role="dialog" aria-modal="true" aria-labelledby="ctitle">
+  <div class="chd">
+    <div><div class="nm" id="ctitle">Saathi<span>.AI</span></div><div class="st">Online</div></div>
+    <label for="clang" style="position:absolute;left:-9999px">Language</label>
+    <select class="lsel" id="clang"><option value="ru">Roman Urdu</option><option value="sd">Sindhi</option><option value="en">English</option></select>
+    <button class="xb" id="cx" aria-label="Close chat"></button>
+  </div>
+  <div class="cbody" id="cbody">
+    <div class="welcome" id="cwel">
+      <div class="wtop"><div class="wbot" aria-hidden="true"><span class="h"></span><span class="v"><i></i><i></i></span></div>
+        <p class="whi" id="whi">Assalam o Alaikum, main Saathi hoon</p>
+        <p class="wq" id="wq">Aaj main aap ki kya madad karun?</p>
+        <p class="wsub" id="wsub">Sehat ke sawal, TB, HIV, periods aur qareeb care. Bina sharm, bina judgement.</p></div>
+      <p class="whint" id="whint">Neeche se koi sawal chunein ya apni baat likhein:</p>
+      <div class="sugg" id="sugg"></div>
+    </div>
+    <div class="clist" id="clist" aria-live="polite"></div>
+  </div>
+  <div class="cfoot">
+    <div class="cqk" id="cqk" aria-label="More topics" hidden></div>
+    <form class="cform" id="cform"><label for="cin" style="position:absolute;left:-9999px">Type your question</label><input id="cin" autocomplete="off" placeholder="Yahan likhein..." maxlength="300"><button class="csend" id="csend" aria-label="Send"></button></form>
+    <p class="cnote">Saathi can make mistakes and does not diagnose. Emergency: call 1122.</p>
+  </div>
+</section>
+<script>
+{
+const W = document.getElementById("cwin"), L = document.getElementById("clist"), I = document.getElementById("cin"), Q = document.getElementById("cqk"), F = document.getElementById("cform"), WEL = document.getElementById("cwel"), BODY = document.getElementById("cbody"), SEND = document.getElementById("csend");
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const T = {
+  ru: { hi: "Assalam o Alaikum, main Saathi hoon", q: "Aaj main aap ki kya madad karun?", sub: "Sehat ke sawal, TB, HIV, periods aur qareeb care. Bina sharm, bina judgement.", hint: "Neeche se koi sawal chunein ya apni baat likhein:", ph: "Yahan likhein...",
+    s: [["TB", "Do hafton se khansi hai, kya karun?"], ["HIV", "Kya HIV khana khane se hota hai?"], ["Periods", "Periods ke bare mein sharm aati hai"]] },
+  sd: { hi: "السلام عليڪم، آئون ساٿي آهيان", q: "اڄ آئون توهان جي ڪهڙي مدد ڪريان؟", sub: "صحت جا سوال، TB، HIV ۽ ويجهي سار سنڀال.", hint: "هيٺ ڏنل سوال چونڊيو يا پنهنجو سوال لکو:", ph: "هتي لکو...",
+    s: [["TB", "مون کي ٻن هفتن کان کنگهه آهي"], ["HIV", "Kya HIV khana khane se hota hai?"], ["Periods", "Periods ke bare mein sharm aati hai"]] },
+  en: { hi: "Hello, I'm Saathi", q: "How can I help you today?", sub: "Health questions, TB, HIV, periods and care near you. No shame, no judgement.", hint: "Pick a question below or type your own:", ph: "Type here...",
+    s: [["TB", "I have had a cough for two weeks"], ["HIV", "Can HIV spread by sharing food?"], ["Periods", "I feel shy asking about periods"]] } };
+const topics = [["Stress", "Main bohat pareshan rehta hoon"], ["Heat", "Garmi mein kya ehtiyat karun?"], ["Find care", "Qareeb hospital kahan hai?"], ["Talk to a person", "Kisi insaan se baat karni hai"], ["Privacy", "Kya meri baat private hai?"], ["TB", "Mujhe do hafton se khansi hai"], ["HIV", "Kya HIV khana khane se hota hai?"]];
+const R = [
+  { m: /(bleed|khoon beh|behosh|unconscious|chest pain|seenay mein dard|saans nahi|can't breathe|suicide|khudkushi|mar jana|emergency)/i, alert: true,
+    a: "Yeh emergency lag rahi hai. Foran 1122 par call karein ya qareebi hospital jayein. Agar aap khud ko nuqsan pohanchane ka soch rahe hain, abhi kisi bharose wale insaan ko batayein. Aap akele nahi hain." },
+  { m: /(khans|cough|tb\b|t\.b|balgham|bukhar|fever|wazan kam|کنگه|کھانسی)/i,
+    a: "Do hafte se zyada khansi ho, khaas tor par bukhar, raat ko paseena ya wazan kam hone ke saath, to TB test karwana zaroori hai. Sirf khansi se diagnosis nahi hota. TB ka ilaaj mumkin hai aur aksar sarkari markaz mein muft hota hai." },
+  { m: /(hiv|aids|eidz)/i,
+    a: "HIV saath khana khane, haath milane, galay milne ya machhar se nahi phailta. Yeh khoon, unprotected sex, ek hi needle istemal karne ya maa se bachay ko ja sakta hai. Test confidential hota hai, aur ilaaj ke saath log lambi sehatmand zindagi guzarte hain." },
+  { m: /(period|haiz|mahwari|menstru|pad\b|sharm|shy)/i,
+    a: "Is mein sharm ki koi baat nahi. Periods aam aur sehatmand amal hai. Saaf pad ya kapra istemal karein, har 4 se 6 ghante badlein, aur haath dhoyen. Agar dard bohat zyada ho ya 7 din se zyada khoon aaye, to doctor se milein." },
+  { m: /(pareshan|stress|udaas|depress|anxiety|ghabrahat|neend|tension)/i,
+    a: "Aap ne batakar acha kiya. Pareshani mehsoos karna kamzori nahi. Kisi bharose wale insaan se baat karna, thori neend aur thora chalna madad karta hai. Agar yeh do hafte se zyada rahe, to main aapko counsellor tak pohanchane mein madad kar sakta hoon." },
+  { m: /(garmi|heat|loo|pani|water|dehydrat)/i,
+    a: "Garmi mein din bhar saaf pani piyen, dopahar 12 se 4 baje dhoop se bachen, aur halke kapre pehnen. Chakkar, ulti ya tez bukhar ho to foran saaye mein le jayein aur 1122 par call karein." },
+  { m: /(hospital|clinic|kahan|qareeb|near|lab|test kahan|doctor)/i,
+    a: "Apna district ya qareebi shehar batayein. Main sirf verified services dikhata hoon aur jo services confirm nahi, unhe saaf batata hoon. (Demo: directory abhi tayyar ho rahi hai.)" },
+  { m: /(insan|insaan|person|human|counsel|navigator|baat karni)/i,
+    a: "Bilkul. Main aapko ek trained community navigator tak pohanchata hoon. Woh aapki zuban mein, izzat ke saath baat karenge. (Demo: human support pilot ke saath shuru hoga.)" },
+  { m: /(private|privacy|raaz|data|secret)/i, a: "Ji haan. Hum sirf zaroori maloomat lete hain, aap ka health data kabhi nahi bechte, aur reports sirf anonymous data se banti hain." },
+  { m: /^(salam|assalam|aoa|hi|hello|hey|salaam)/i, a: "Wa Alaikum Assalam! Aaj main aap ki kya madad kar sakta hoon?" },
+  { m: /(shukriya|thank|thanks|meherbani)/i, a: "Aap ka shukriya! Apna khayal rakhein. Koi aur sawal ho to zaroor poochein." }];
+let lang = "ru", busy = false, lastFocus = null;
+const scrollEnd = () => { BODY.scrollTop = BODY.scrollHeight; };
+const push = (html, who, extra = "") => { const d = document.createElement("div"); d.className = `cm ${who} ${extra}`; d.innerHTML = `<div class="bub">${html}</div>`; L.appendChild(d); scrollEnd(); return d; };
+const say = (text, opts = {}) => new Promise(res => { busy = true; SEND.disabled = true;
+  const t = push('<span class="ctyp" aria-label="Saathi is typing"><i></i><i></i><i></i></span>', "b");
+  setTimeout(() => { t.querySelector(".bub").innerHTML = esc(text); if (opts.alert) t.classList.add("alert"); scrollEnd(); busy = false; SEND.disabled = false; res(); }, RM ? 0 : Math.min(1600, 500 + text.length * 8)); });
+const answer = q => { const r = R.find(x => x.m.test(q)); if (r) return say(r.a, { alert: r.alert });
+  return say("Shukriya aap ke sawal ka. Yeh demo abhi kuch topics jaanta hai: TB, HIV, periods, stress, garmi, qareeb care aur privacy. Mukammal Saathi medically reviewed jawab dega. Emergency mein 1122 par call karein."); };
+const startChat = () => { if (!WEL.hidden) { WEL.hidden = true; WEL.style.display = "none"; Q.hidden = false; } };
+const ask = q => { q = q.trim(); if (!q || busy) return; startChat(); push(esc(q), "u"); answer(q); };
+const paint = () => { const t = T[lang]; document.getElementById("whi").textContent = t.hi; document.getElementById("wq").textContent = t.q; document.getElementById("wsub").textContent = t.sub; document.getElementById("whint").textContent = t.hint; I.placeholder = t.ph; I.dir = lang === "sd" ? "rtl" : "ltr";
+  const rtl = lang === "sd"; ["whi", "wq", "wsub", "whint"].forEach(id => { const e = document.getElementById(id); e.dir = rtl ? "rtl" : "ltr"; e.style.fontFamily = rtl ? '"Noto Naskh Arabic",serif' : ""; });
+  document.getElementById("sugg").innerHTML = t.s.map((x, i) => `<button type="button" data-s="${i}"><em>${x[0]}</em><span${rtl && /[؀-ۿ]/.test(x[1]) ? ' dir="rtl"' : ""}>${esc(x[1])}</span></button>`).join(""); };
+paint();
+document.getElementById("sugg").addEventListener("click", e => { const b = e.target.closest("button"); if (b) ask(T[lang].s[b.dataset.s][1]); });
+Q.innerHTML = topics.map((t, i) => `<button type="button" data-t="${i}">${t[0]}</button>`).join("");
+Q.addEventListener("click", e => { const b = e.target.closest("button"); if (b) ask(topics[b.dataset.t][1]); });
+F.addEventListener("submit", e => { e.preventDefault(); ask(I.value); I.value = ""; });
+document.getElementById("clang").addEventListener("change", e => { lang = e.target.value; paint(); });
+const open = () => { lastFocus = document.activeElement; document.body.classList.add("chat-open"); setTimeout(() => I.focus(), 300); };
+const close = () => { document.body.classList.remove("chat-open"); if (lastFocus && lastFocus.focus) lastFocus.focus(); };
+document.getElementById("cx").addEventListener("click", close);
+document.getElementById("cdim").addEventListener("click", close);
+document.addEventListener("keydown", e => { if (!document.body.classList.contains("chat-open")) return; if (e.key === "Escape") close();
+  if (e.key === "Tab") { const f = [...W.querySelectorAll("button,input,select")].filter(x => !x.disabled && x.offsetParent); const a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } } });
+document.querySelectorAll("a, button").forEach(el => { if (W.contains(el)) return; if (/talk to saathi|connect with saathi/i.test(el.textContent) || /#saathi$/.test(el.getAttribute("href") || "")) el.addEventListener("click", e => { e.preventDefault(); const nav = document.getElementById("nav"); if (nav) nav.classList.remove("open"); open(); }); });
+window.saathiAsk = q => { open(); const go = () => { if (busy) return setTimeout(go, 250); if (q) ask(q); }; setTimeout(go, RM ? 0 : 500); };
+if (location.hash === "#chat") open();
+}
+</script>
+</body>
+</html>
