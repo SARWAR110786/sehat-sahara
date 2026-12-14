@@ -99,9 +99,9 @@ export default function Hero() {
         <div>
           <p className="pre">{t("pre")}</p>
           <h1 id="hero-title">
-            <span className="l1">{t("l1")} <span className="bot" aria-hidden="true"><span className="ant" /><span className="ear" /><span className="ear r" /><span className="hd" /><span className="vs"><i /><i /></span></span></span>
-            <span className="l2">{t("l2")}</span>
-            <span className="box">{t("box")}</span><br />
+            <span className="l1">{t("l1")} <span className="bot" aria-hidden="true"><span className="ant" /><span className="ear" /><span className="ear r" /><span className="hd" /><span className="vs"><i /><i /></span></span></span>{" "}
+            <span className="l2">{t("l2")}</span>{" "}
+            <span className="box">{t("box")}</span>{" "}<br />
             <span className="box2">{t("box2")}</span>
           </h1>
           <p className="sub">{t("sub")}</p>
