@@ -1,9 +1,25 @@
-# Sehat Sahara AI
+# Sehat Sahara AI website
 
-Website for Sehat Sahara AI, a youth-led community health innovation from Sindh, Pakistan, and its AI health companion, Saathi.
+Next.js (App Router) + TypeScript + Tailwind CSS 4 site for Sehat Sahara AI and Saathi.
 
-Static site: open `index.html`. Pages: Home, Our work, Community, Vision and impact, Partner with us.
+## Run locally
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build && npm start
+BASE=http://localhost:3000 npm run test:a11y   # axe checks, light and dark
+```
 
-The Saathi chat on the site currently uses demo replies. It is designed to be connected to an n8n workflow later.
+## Structure
+- `app/[locale]/` pages: Home, Our work (`/work`), Community, Vision and impact (`/approach`), Partner, Privacy, Saathi chat (`/saathi`)
+- `app/api/saathi/route.ts` streaming chat endpoint with rate limit. Uses demo replies from `lib/saathi-demo.ts`; forwards to n8n when `N8N_WEBHOOK_URL` is set. Emergency wording is always answered locally.
+- `app/[locale]/partner/actions.ts` contact Server Action (Zod, honeypot, rate limit, SMTP). If SMTP isn't configured it tells the visitor the message was **not** sent.
+- `messages/*.json` UI text for English, Roman Urdu (`/roman`) and Sindhi (`/sd`, right to left). Missing keys fall back to English.
+- `lib/site.ts` contact email, WhatsApp, reviewer name and sourced statistics. Leave a value empty to hide it.
+- `components/hero/` the original hero, ported unchanged in design.
 
-Disclaimer: Sehat Sahara AI and Saathi provide health education and information support. They are not substitutes for medical consultation, diagnosis, testing, treatment or emergency care.
+## Environment variables
+See `.env.example`. Set them in the hosting panel, never in the repo.
+
+## Content rules
+Only add statistics with a source link. Mark features Live, Planned or Demo honestly. Real stories only with informed consent.
